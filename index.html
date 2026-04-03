@@ -34,15 +34,15 @@
         <div class="pt-5 grid grid-cols-3 gap-3">
             <div class="bg-[#ffffff] border-gray-700 rounded-md p-5">
                 <P class="text-xl">Total</P>
-                <h2 class="font-bold text-2xl text-[#002c5c]">8</h2>
+                <h2 id="total-job" class="font-bold text-2xl text-[#002c5c]">0</h2>
             </div>
             <div class="bg-[#ffffff] border-gray-700 rounded-md p-5">
                 <P class="text-xl">Interview</P>
-                <h2 class="font-bold text-2xl text-[#10b981]">0</h2>
+                <h2 id="interview-job" class="font-bold text-2xl text-[#10b981]">0</h2>
             </div>
             <div class="bg-[#ffffff] border-gray-700 rounded-md p-5">
                 <P class="text-xl">Rejected</P>
-                <h2 class="font-bold text-2xl text-[#ef4444]">0</h2>
+                <h2 id="rejected-job" class="font-bold text-2xl text-[#ef4444]">0</h2>
             </div>
         </div>
     </header>
@@ -53,7 +53,7 @@
             <h2 class="font-bold text-[#002c5c]">Available Jobs</h2>
             <div class="space-x-2">
                 <button class="btn hover:bg-blue-500">All</button>
-                <button class="btn hover:bg-blue-500">Interview</button>
+                <button  class="btn hover:bg-blue-500">Interview</button>                
                 <button class="btn hover:bg-blue-500">Rejected</button>
             </div>
         </div>
@@ -62,8 +62,8 @@
         </div>
     </section>
 
-    <section class="my-4 grid grid-rows-8 gap-3">
-        <div class="flex justify-between rounded-sm bg-[#ffffff] border-gray-700 p-5">
+    <section id="card-container" class="my-4 grid grid-rows-8 gap-3">
+        <div class="crd flex justify-between rounded-sm bg-[#ffffff] border-gray-700 p-5">
             <div class="space-y-2">
                 <h2 class="text-[#002c5c] font-bold">Mobile First Corp</h2>
                 <p>React Native Developer</p>
@@ -72,8 +72,8 @@
                 <p>Build cross-platform mobile applications using React Native. Work on products used by millions of
                     users worldwide.</p>
                 <div class="flex gap-3">
-                    <button class="btn text-[#10b981] border-green-600 hover:bg-green-200">INTERVIEW</button>
-                    <button class="btn text-[#ef4444] border-red-600 hover:bg-red-200">REJECTED</button>
+                    <button id="interview-1" class="btn text-[#10b981] border-green-600 hover:bg-green-200">INTERVIEW</button>
+                    <button id="rejected-1" class="btn text-[#ef4444] border-red-600 hover:bg-red-200">REJECTED</button>
                 </div>
 
             </div>
@@ -82,7 +82,7 @@
             </div>
         </div>
 
-        <div class="flex justify-between rounded-sm bg-[#ffffff] border-gray-700 p-5">
+        <div class="crd flex justify-between rounded-sm bg-[#ffffff] border-gray-700 p-5">
             <div class="space-y-2">
                 <h2 class="text-[#002c5c] font-bold">WebFlow Agency</h2>
                 <p>Web Designer & Developer</p>
@@ -90,8 +90,8 @@
                 <button class="btn bg-[#eef4ff]">Not Applied</button>
                 <p>Create stunning web experiences for high-profile clients. Must have portfolio and experience with modern web design trends.</p>
                 <div class="flex gap-3">
-                    <button class="btn text-[#10b981] border-green-600 hover:bg-green-200">INTERVIEW</button>
-                    <button class="btn text-[#ef4444] border-red-600 hover:bg-red-200">REJECTED</button>
+                    <button id="interview-2" class="btn text-[#10b981] border-green-600 hover:bg-green-200">INTERVIEW</button>
+                    <button id="rejected-2" class="btn text-[#ef4444] border-red-600 hover:bg-red-200">REJECTED</button>
                 </div>
 
             </div>
@@ -100,7 +100,7 @@
             </div>
         </div>
 
-        <div class="flex justify-between rounded-sm bg-[#ffffff] border-gray-700 p-5">
+        <div class="crd flex justify-between rounded-sm bg-[#ffffff] border-gray-700 p-5">
             <div class="space-y-2">
                 <h2 class="text-[#002c5c] font-bold">DataViz Solutions</h2>
                 <p>Data Visualization Specialist</p>
@@ -108,8 +108,8 @@
                 <button class="btn bg-[#eef4ff]">Not Applied</button>
                 <p>Transform complex data into compelling visualizations. Required skills: D3.js, React, and strong analytical thinking.</p>
                 <div class="flex gap-3">
-                    <button class="btn text-[#10b981] border-green-600 hover:bg-green-200">INTERVIEW</button>
-                    <button class="btn text-[#ef4444] border-red-600 hover:bg-red-200">REJECTED</button>
+                    <button id="interview-3" class="btn text-[#10b981] border-green-600 hover:bg-green-200">INTERVIEW</button>
+                    <button id="rejected-3" class="btn text-[#ef4444] border-red-600 hover:bg-red-200">REJECTED</button>
                 </div>
 
             </div>
@@ -118,7 +118,7 @@
             </div>
         </div>
 
-        <div class="flex justify-between rounded-sm bg-[#ffffff] border-gray-700 p-5">
+        <div class="crd flex justify-between rounded-sm bg-[#ffffff] border-gray-700 p-5">
             <div class="space-y-2">
                 <h2 class="text-[#002c5c] font-bold">CloudFirst Inc</h2>
                 <p>Backend Developer</p>
@@ -126,8 +126,8 @@
                 <button class="btn bg-[#eef4ff]">Not Applied</button>
                 <p>Design and maintain scalable backend systems using Python and AWS. Work with modern DevOps practices and cloud infrastructure.</p>
                 <div class="flex gap-3">
-                    <button class="btn text-[#10b981] border-green-600 hover:bg-green-200">INTERVIEW</button>
-                    <button class="btn text-[#ef4444] border-red-600 hover:bg-red-200">REJECTED</button>
+                    <button id="interview-4" class="btn text-[#10b981] border-green-600 hover:bg-green-200">INTERVIEW</button>
+                    <button id="rejected-4" class="btn text-[#ef4444] border-red-600 hover:bg-red-200">REJECTED</button>
                 </div>
 
             </div>
@@ -136,7 +136,7 @@
             </div>
         </div>
 
-        <div class="flex justify-between rounded-sm bg-[#ffffff] border-gray-700 p-5">
+        <div class="crd flex justify-between rounded-sm bg-[#ffffff] border-gray-700 p-5">
             <div class="space-y-2">
                 <h2 class="text-[#002c5c] font-bold">Innovation Labs</h2>
                 <p>UI/UX Engineer</p>
@@ -144,8 +144,8 @@
                 <button class="btn bg-[#eef4ff]">Not Applied</button>
                 <p>Create beautiful and functional user interfaces for our suite of products. Strong design skills and frontend development expertise required.</p>
                 <div class="flex gap-3">
-                    <button class="btn text-[#10b981] border-green-600 hover:bg-green-200">INTERVIEW</button>
-                    <button class="btn text-[#ef4444] border-red-600 hover:bg-red-200">REJECTED</button>
+                    <button id="interview-5" class="btn text-[#10b981] border-green-600 hover:bg-green-200">INTERVIEW</button>
+                    <button id="rejected-5" class="btn text-[#ef4444] border-red-600 hover:bg-red-200">REJECTED</button>
                 </div>
 
             </div>
@@ -154,7 +154,7 @@
             </div>
         </div>
 
-        <div class="flex justify-between rounded-sm bg-[#ffffff] border-gray-700 p-5">
+        <div class="crd flex justify-between rounded-sm bg-[#ffffff] border-gray-700 p-5">
             <div class="space-y-2">
                 <h2 class="text-[#002c5c] font-bold">MegaCorp Solutions</h2>
                 <p>JavaScript Developer</p>
@@ -162,8 +162,8 @@
                 <button class="btn bg-[#eef4ff]">Not Applied</button>
                 <p>Build enterprise applications with JavaScript and modern frameworks. We offer competitive compensation, health insurance, and professional development opportunities.</p>
                 <div class="flex gap-3">
-                    <button class="btn text-[#10b981] border-green-600 hover:bg-green-200">INTERVIEW</button>
-                    <button class="btn text-[#ef4444] border-red-600 hover:bg-red-200">REJECTED</button>
+                    <button id="interview-6" class="btn text-[#10b981] border-green-600 hover:bg-green-200">INTERVIEW</button>
+                    <button id="rejected-6" class="btn text-[#ef4444] border-red-600 hover:bg-red-200">REJECTED</button>
                 </div>
 
             </div>
@@ -172,7 +172,7 @@
             </div>
         </div>
 
-        <div class="flex justify-between rounded-sm bg-[#ffffff] border-gray-700 p-5">
+        <div class="crd flex justify-between rounded-sm bg-[#ffffff] border-gray-700 p-5">
             <div class="space-y-2">
                 <h2 class="text-[#002c5c] font-bold">StartupXYZ</h2>
                 <p>Full Stack Engineer</p>
@@ -180,8 +180,8 @@
                 <button class="btn bg-[#eef4ff]">Not Applied</button>
                 <p>Join our fast-growing startup and work on our core platform. Experience with Node.js and React required. Great benefits and equity package included.</p>
                 <div class="flex gap-3">
-                    <button class="btn text-[#10b981] border-green-600 hover:bg-green-200">INTERVIEW</button>
-                    <button class="btn text-[#ef4444] border-red-600 hover:bg-red-200">REJECTED</button>
+                    <button id="interview-7" class="btn text-[#10b981] border-green-600 hover:bg-green-200">INTERVIEW</button>
+                    <button id="rejected-7" class="btn text-[#ef4444] border-red-600 hover:bg-red-200">REJECTED</button>
                 </div>
 
             </div>
@@ -190,7 +190,7 @@
             </div>
         </div>
 
-        <div class="flex justify-between rounded-sm bg-[#ffffff] border-gray-700 p-5">
+        <div class="crd flex justify-between rounded-sm bg-[#ffffff] border-gray-700 p-5">
             <div class="space-y-2">
                 <h2 class="text-[#002c5c] font-bold">TechCorp Industries</h2>
                 <p>Senior Frontend Developer</p>
@@ -198,8 +198,8 @@
                 <button class="btn bg-[#eef4ff]">Not Applied</button>
                 <p>We are looking for an experienced Frontend Developer to build scalable web applications using React and TypeScript. You will work with a talented team on cutting-edge projects.</p>
                 <div class="flex gap-3">
-                    <button class="btn text-[#10b981] border-green-600 hover:bg-green-200">INTERVIEW</button>
-                    <button class="btn text-[#ef4444] border-red-600 hover:bg-red-200">REJECTED</button>
+                    <button id="interview-8"class="btn text-[#10b981] border-green-600 hover:bg-green-200">INTERVIEW</button>
+                    <button id="rejected-8"class="btn text-[#ef4444] border-red-600 hover:bg-red-200">REJECTED</button>
                 </div>
 
             </div>
@@ -209,7 +209,9 @@
         </div>    
         
         
+        <script src="./script/machine.js"></script>
         <script src="./script/interview.js"></script>
+        <script src="./script/rejected.js"></script>
     </section>
 
 
